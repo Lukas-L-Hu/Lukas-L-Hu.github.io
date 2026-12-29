@@ -9,13 +9,13 @@ const experiences = {
       title: 'Associate Software Engineer',
       company: 'CareFirst BlueCross BlueShield',
       date: 'December 2025-present',
-      details: ["Supported the development of automation frameworks and database validation efforts, utilizing TypeScript, Java, Postgres, and MongoDB."]
+      details: ["I currently work on developing and maintaining automated testing infrastructure to improve software quality and reliability. My responsibilities include modularizing a TypeScript automation framework to improve reusability and maintainability, developing and optimizing SQL and MongoDB queries to validate database records against frontend output, and implementing automated UI and API tests using Playwright and Karate. I also collaborate with engineering teams to support regression testing, identify data inconsistencies, and ensure the reliability of application workflows and backend services."]
     },
     {
-      title: 'Software Engineering Intern',
+      title: 'AI Engineering Intern',
       company: 'Cloud2 Labs',
       date: 'Fall 2025',
-      details: ["I worked on AI applications to support pre-sales enablement for enterprise customers, building a FastAPI powered backend with a React.js front-end. My role in the development of these applications included containerization with Docker as well as the successful implementation of text-to-speech and retrieval augmented generation capabilities."]
+      details: ["During my time interning as an AI Engineer, I developed AI sample applications using FastAPI, LangChain, and React to demonstrate different model inference capabilities. My work included building applications for retrieval-augmented generation (RAG), AI agent workflows, and text-to-speech. I also leveraged Docker to containerize these applications, enabling consistent deployment through Cloud2 Labs' inference stack and providing customers with deployable reference applications to help them get started with their purchased hardware."]
     },
     {
       title: 'Software Engineering Intern',
@@ -46,7 +46,7 @@ export default function ExperienceTabs() {
   const [activeTab, setActiveTab] = useState('Work');
 
   return (
-    <div className="w-full flex flex-col items-center px-4 pt-16 pb-24 text-white">
+    <div className="w-full flex flex-col items-center px-4 pt-16 pb-4 text-white">
 
       <div className="flex flex-wrap justify-center gap-4 md:gap-8 mb-12 relative">
         {tabs.map(tab => (
@@ -75,11 +75,12 @@ export default function ExperienceTabs() {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
           transition={{ duration: 0.4 }}
-          className={`gap-8 ${
-            experiences[activeTab].length === 1
-                ? 'grid grid-cols-1 md:flex md:justify-center'
-                : 'grid grid-cols-1 md:grid-cols-2'
-            }`}
+          // className={`gap-8 ${
+          //   experiences[activeTab].length === 1
+          //       ? 'grid grid-cols-1 md:flex md:justify-center'
+          //       : 'grid grid-cols-1 md:grid-cols-2'
+          //   }`}
+          className="flex flex-col gap-8 w-full max-w-6xl"
 
         >
           {experiences[activeTab].map((exp, index) => (
