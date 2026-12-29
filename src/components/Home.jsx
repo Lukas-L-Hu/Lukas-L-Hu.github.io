@@ -79,7 +79,7 @@ export default function Home() {
           <motion.h2
           initial={{ opacity: 0, x: 50 }}
           animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 1 }}>Hi! My name is Lukas Hu and I am currently a software engineer for CareFirst BlueCross BlueShield in the Washington D.C. metropolitan area where I develop testing frameworks and applications using Java Spring Boot. I also leverage tools such as Docker, AWS, and Kubernetes to support CareFirst's cloud migration effort.
+          transition={{ duration: 1 }}>Hi! My name is Lukas Hu and I am currently a software engineer for CareFirst BlueCross BlueShield in the Washington D.C. metropolitan area where I develop testing frameworks and applications using Java and TypeScript.
           </motion.h2>
           <br></br>
           <motion.h2
@@ -110,7 +110,7 @@ export default function Home() {
           initial={{ opacity: 0, x: -50 }}
           animate={{ opacity: 1, x: 0 }}
           transition={{ duration: 1 }}>
-            I also really enjoy trying new foods with some of my favorite cuisines being Taiwanese, Korean, Peruvian, Ethiopian, and Venezuelan as some of my favorites that I have tried.
+            I also really enjoy trying new foods with some of my favorite cuisines being Taiwanese, Korean, Peruvian, Ethiopian, and Bolivian as some of my favorites that I have tried.
             I love trying new restaurants and I love new recommendations for restaurants around California, Las Vegas, DC, or wherever I end up.
           </motion.h2>
         </div>
